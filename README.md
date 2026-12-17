@@ -390,4 +390,4 @@ started=2026-12-09T10:00:00Z
 
 ---
 
-Created by **koboolean** · [GitHub](https://github.com/used-comp-koboolean/spring-gradle-jar-adder)
+Created by **koboolean** · [GitHub](https://github.com/used-comp/spring-gradle-jar-adder)
